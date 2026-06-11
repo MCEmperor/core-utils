@@ -16,7 +16,7 @@ import java.util.stream.Stream;
  * Comparable<T>} so that the boundaries can be logically ordered and compared, for example, {@code Integer} or {@code
  * LocalDate}
  */
-public interface Range<S extends Range<S, T>, T extends Comparable<T>> {
+public interface Range<S extends Range<S, T>, T extends Comparable<? super T>> {
 
     /**
      * Checks if this range "touches" or "abuts" the provided other range.
